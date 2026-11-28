@@ -21,20 +21,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Enable GitHub Pages
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set +e
-          resp=$(gh api --method POST "repos/${GITHUB_REPOSITORY}/pages" -f build_type=workflow 2>&1)
-          code=$?
-          set -e
-          if [ "$code" -ne 0 ]; then
-            echo "$resp"
-            echo "$resp" | grep -q '409' && exit 0
-            exit "$code"
-          fi
-          echo "$resp"
       - name: Checkout
         uses: actions/checkout@v4
       - name: Upload site
