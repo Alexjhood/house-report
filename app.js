@@ -184,7 +184,7 @@
     return `
       <article class="card" data-id="${logic.escapeHtml(id)}">
         <div class="photo">
-          ${src ? `<img alt="${logic.escapeHtml(pick.name || "Property")}" src="${logic.escapeHtml(src)}">` : ""}
+          ${src ? `<img alt="${logic.escapeHtml(pick.name || "Property")}" src="${logic.escapeHtml(src)}" loading="lazy">` : ""}
           <p class="photo-fallback">Photo unavailable</p>
         </div>
         <div class="card-body">
