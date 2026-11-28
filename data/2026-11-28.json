@@ -18,65 +18,9 @@
   ],
   "picks": [
     {
-      "id": "rightmove-173635745",
-      "scenario": 1,
-      "rank": 1,
-      "name": "Strand House, Treknow (Tintagel)",
-      "area": "Treknow, Tintagel, Cornwall, PL34 0EN",
-      "url": "https://www.rightmove.co.uk/properties/173635745",
-      "price": "£585,000 guide",
-      "beds": 5,
-      "land_garden": "Private enclosed lawned garden with planting and two apple trees; size not stated",
-      "garage": "Yes — garage, plus a workshop (power and water) and a timber garden shed; parking for up to five cars",
-      "note": "Period house in the hamlet of Treknow, between Tintagel and Trebarwith Strand, in an AONB, with immediate access to the South West Coast Path via an adjacent byway. Five double bedrooms, a garage and workshop, and a 10–15 minute walk to the beach: the closest match this week for size, storage and walks.",
-      "image": "images/strand-house-treknow.jpg"
-    },
-    {
-      "id": "rightmove-167424479",
-      "scenario": 1,
-      "rank": 2,
-      "name": "Barn conversion, Davidstow",
-      "area": "Davidstow, Camelford, Cornwall, PL32 9YA",
-      "url": "https://www.rightmove.co.uk/properties/167424479",
-      "price": "£450,000 guide",
-      "beds": 4,
-      "land_garden": "Enclosed rear garden, mainly lawn with a raised flower bed and paved seating; size not stated",
-      "garage": "Yes — double garage with power, light and water, and a private driveway",
-      "note": "Recently converted barn in a gated hamlet at Davidstow, with Bodmin Moor about 1 mile away. Four bedrooms and a proper double garage at the lower end of the budget; it is semi-detached in a complex of five conversions.",
-      "image": "images/davidstow-barn.jpg"
-    },
-    {
-      "id": "onthemarket-20088670",
-      "scenario": 1,
-      "rank": 3,
-      "name": "Dolphin Cottage, Trewoofe",
-      "area": "Trewoofe, near Lamorna, Penzance, Cornwall, TR19",
-      "url": "https://www.onthemarket.com/details/20088670/",
-      "price": "£600,000",
-      "beds": 3,
-      "land_garden": "Approximately 2.5 acres of wildflower meadow with cottage-style gardens, plus a pond, vegetable patch and polytunnel",
-      "garage": "Yes — detached garage, plus a workshop and a studio",
-      "note": "Country cottage at Trewoofe near Lamorna, with land, a garage, workshop and studio. The listing places nearby Lamorna Cove on the South West Coast Path between Porthcurno and Mousehole. Only three bedrooms, so it is weaker on the bedroom must-have.",
-      "image": "images/dolphin-cottage-trewoofe.jpg"
-    },
-    {
-      "id": "rightmove-89160723",
-      "scenario": 1,
-      "rank": 4,
-      "name": "Character property, Breage",
-      "area": "Breage, Helston, Cornwall, TR13 9NS",
-      "url": "https://www.rightmove.co.uk/properties/89160723",
-      "price": "£450,000 guide",
-      "beds": 6,
-      "land_garden": "Plot of gardens plus a ½-acre paddock and other land, per the listing, described as including paddock.",
-      "garage": "Yes — garages, workshop",
-      "note": "6-bedroom character property in Breage, Cornwall. Two traditional character homes for improvement. The location is ideal for countryside walks and exploring the coastal beaches and ports such as Praa Sands, Rinsey, Perranuthnoe and Porthleven. The listing flags modernisation, updating or renovation work.",
-      "image": "images/character-property-breage.jpg"
-    },
-    {
       "id": "rightmove-173388536",
       "scenario": 1,
-      "rank": 5,
+      "rank": 1,
       "name": "Detached house, St. Clether",
       "area": "St. Clether, Launceston, Cornwall, PL15 8PU",
       "url": "https://www.rightmove.co.uk/properties/173388536",
@@ -88,23 +32,9 @@
       "image": "images/detached-house-st-clether.jpg"
     },
     {
-      "id": "rightmove-88245591",
-      "scenario": 1,
-      "rank": 6,
-      "name": "Character property, Gorran",
-      "area": "Gorran, St Austell, Cornwall, PL26 6LR",
-      "url": "https://www.rightmove.co.uk/properties/88245591",
-      "price": "£550,000",
-      "beds": 5,
-      "land_garden": "Plot of approximately half an acre, per the listing.",
-      "garage": "Yes — garages, double garage",
-      "note": "5-bedroom character property in Gorran, Cornwall. Detached Grade listed home. Located close to the peaceful fishing village of Gorran Haven, the property enjoys close proximity to Caerhays beach, stunning coastline, and scenic coastal walks.",
-      "image": "images/character-property-gorran.jpg"
-    },
-    {
       "id": "rightmove-91583958",
       "scenario": 1,
-      "rank": 7,
+      "rank": 2,
       "name": "Detached house, Rosewarne Downs",
       "area": "Rosewarne Downs, Camborne, Cornwall, TR14 0BD",
       "url": "https://www.rightmove.co.uk/properties/91583958",
@@ -116,50 +46,9 @@
       "image": "images/detached-house-rosewarne-downs.jpg"
     },
     {
-      "id": "onthemarket-20820542",
-      "scenario": 1,
-      "rank": 8,
-      "name": "Kenython House, St Just (Penzance)",
-      "area": "Kenython Lane, St Just, Penzance, Cornwall",
-      "url": "https://www.onthemarket.com/details/20820542/",
-      "price": "£450,000 guide (online auction 15 Dec 2026; buyer's fees on top)",
-      "beds": 7,
-      "land_garden": "Just over eight and a half acres of land.",
-      "garage": "Yes — double garage",
-      "note": "Former Captain's House with an attached three-bedroom bungalow (Seascape, previously used as a holiday let), in a remote spot next to the moors with views over open countryside and out to sea towards the Isles of Scilly. Sold by online auction (lot 138), vacant, and the listing calls it a restoration project.",
-      "image": "images/kenython-house-st-just-penzance.jpg"
-    },
-    {
-      "id": "onthemarket-14885979",
-      "scenario": 1,
-      "rank": 9,
-      "name": "Two cottages, Kelynack (St Just)",
-      "area": "Kelynack, Penzance, Cornwall, TR19",
-      "url": "https://www.onthemarket.com/details/14885979/",
-      "price": "£475,000",
-      "beds": 5,
-      "garage": "Yes — two garages",
-      "note": "Two cottages offered together for the first time in over 100 years: a three-bedroom cottage plus the two-bedroom Hill Cottage, with the possibility of converting them into one house (subject to consents). Rural views and a short walk to Cot Valley; no onward chain.",
-      "image": "images/two-cottages-kelynack-st-just.jpg"
-    },
-    {
-      "id": "rightmove-90633858",
-      "scenario": 1,
-      "rank": 10,
-      "name": "The Old Chapel",
-      "area": "The Old Chapel, Trewarmett, Cornwall, PL34 0ET",
-      "url": "https://www.rightmove.co.uk/properties/90633858",
-      "price": "£500,000",
-      "beds": 4,
-      "land_garden": "Garden with lawn, patio and terrace; size not stated",
-      "garage": "Yes — large garage, fits two cars",
-      "note": "4-bedroom semi-detached house in Trewarmett, Cornwall. Out and About Trewarmett is a small village in Tintagel, about a 30-minute walk away from the mile-long stretch of golden sand at Trebarwith Bay.",
-      "image": "images/the-old-chapel.jpg"
-    },
-    {
       "id": "rightmove-93203811",
       "scenario": 1,
-      "rank": 11,
+      "rank": 3,
       "name": "Detached house, West Curry",
       "area": "West Curry, Boyton, Launceston, Cornwall, PL15 8NS",
       "url": "https://www.rightmove.co.uk/properties/93203811",
@@ -173,7 +62,7 @@
     {
       "id": "rightmove-94496811",
       "scenario": 1,
-      "rank": 12,
+      "rank": 4,
       "name": "Detached house, Luxulyan Village",
       "area": "Luxulyan Village, Cornwall, PL30 5EA",
       "url": "https://www.rightmove.co.uk/properties/94496811",
@@ -185,23 +74,9 @@
       "image": "images/detached-house-luxulyan-village.jpg"
     },
     {
-      "id": "rightmove-95406150",
-      "scenario": 1,
-      "rank": 13,
-      "name": "Detached house, Numphra",
-      "area": "Numphra, St Just, Cornwall, TR19 7RP",
-      "url": "https://www.rightmove.co.uk/properties/95406150",
-      "price": "£625,000 guide",
-      "beds": 5,
-      "land_garden": "Plot of approximately 8 acres, per the listing, described as including woodland, stream and meadow.",
-      "garage": "Yes — detached garage",
-      "note": "5-bedroom detached house in Numphra, Cornwall. Annexe: two bedrooms. The property is situated in an area of outstanding natural beauty and will make an ideal family home with the potential for annexe accommodation for dependent relative or supplementary income.",
-      "image": "images/detached-house-numphra.jpg"
-    },
-    {
       "id": "rightmove-93107004",
       "scenario": 1,
-      "rank": 14,
+      "rank": 5,
       "name": "Character property, Rosudgeon",
       "area": "Rosudgeon, Penzance - Period home on a generous plot, Cornwall, TR20 9PP",
       "url": "https://www.rightmove.co.uk/properties/93107004",
@@ -215,7 +90,7 @@
     {
       "id": "rightmove-91747116",
       "scenario": 1,
-      "rank": 15,
+      "rank": 6,
       "name": "Barn, Mabe Burnthouse",
       "area": "Antron Lane, Mabe Burnthouse, Cornwall, TR10 9JD",
       "url": "https://www.rightmove.co.uk/properties/91747116",
@@ -227,23 +102,9 @@
       "image": "images/barn-mabe-burnthouse.jpg"
     },
     {
-      "id": "rightmove-92653050",
-      "scenario": 1,
-      "rank": 16,
-      "name": "Semi-detached house, Higher Trevethan",
-      "area": "Higher Trevethan, Redruth, Cornwall, TR16 5HJ",
-      "url": "https://www.rightmove.co.uk/properties/92653050",
-      "price": "£597,500 guide",
-      "beds": 3,
-      "land_garden": "Plot of approaching three acres, per the listing, described as including stables.",
-      "garage": "Yes — double garage, garaging, workshop",
-      "note": "3-bedroom semi-detached house in Higher Trevethan, Cornwall. The central location gives easy access to the surfing beaches of the north coast (Porthtowan 12mins, Perranporth 15mins) and the calmer waters of the south coast (Swanpool and Maenporth 25mins).",
-      "image": "images/semi-detached-house-higher-trevethan.jpg"
-    },
-    {
       "id": "rightmove-87984162",
       "scenario": 1,
-      "rank": 17,
+      "rank": 7,
       "name": "Detached house, Lower Ninnis",
       "area": "Lower Ninnis, Trythall, Newmill, Penzance, Cornwall, TR20 8XR",
       "url": "https://www.rightmove.co.uk/properties/87984162",
@@ -257,7 +118,7 @@
     {
       "id": "rightmove-90826578",
       "scenario": 1,
-      "rank": 18,
+      "rank": 8,
       "name": "Doublebois House",
       "area": "Doublebois House, Liskeard, Cornwall, PL14 6LD",
       "url": "https://www.rightmove.co.uk/properties/90826578",
@@ -265,27 +126,13 @@
       "beds": 4,
       "land_garden": "Garden with woodland; size not stated",
       "garage": "Yes — garage",
-      "note": "4-bedroom country house in Liskeard, Cornwall. Unique Character Property. You are surrounded by rolling Cornish countryside and woodland walks, yet remarkably well-connected.",
+      "note": "4-bedroom country house in Liskeard, Cornwall. Unique Character Property. You are surrounded by rolling Cornish countryside and woodland walks, yet remarkably well-connected. Detached status not stated.",
       "image": "images/doublebois-house.jpg"
-    },
-    {
-      "id": "rightmove-162935165",
-      "scenario": 1,
-      "rank": 19,
-      "name": "Mill Farm and Mill Farm Barn",
-      "area": "Mill Farm and Mill Farm Barn, Mill Road, Millbrook, Cornwall, PL10 1EN",
-      "url": "https://www.rightmove.co.uk/properties/162935165",
-      "price": "£650,000",
-      "beds": 8,
-      "land_garden": "Plot of 0.87 of an acre shared by the farmhouse and barn, per the listing.",
-      "garage": "Yes — garage",
-      "note": "8-bedroom detached house in Millbrook, Cornwall. Detached farmhouse + detached barn conversion. They are situated in the heart of the village on Mill road and enjoy some fine views of the tidal creek from varying parts of the properties and gardens.",
-      "image": "images/mill-farm-and-mill-farm-barn.jpg"
     },
     {
       "id": "rightmove-91892205",
       "scenario": 1,
-      "rank": 20,
+      "rank": 9,
       "name": "Home Farm Barns",
       "area": "Home Farm Barns, Trevarno, Sithney, Cornwall, TR13 0RU",
       "url": "https://www.rightmove.co.uk/properties/91892205",
@@ -293,41 +140,13 @@
       "beds": 4,
       "land_garden": "Garden with lawn, patio and woodland; size not stated",
       "garage": "Yes — garage",
-      "note": "4-bedroom barn conversion in Trevarno, Cornwall. Beautifully presented four-bedroom character barn conversion. Helston also serves as the gateway to the beautiful Lizard Peninsula, renowned for its dramatic coastline, picturesque harbours and stunning beaches.",
+      "note": "4-bedroom barn conversion in Trevarno, Cornwall. Beautifully presented four-bedroom character barn conversion. Helston also serves as the gateway to the beautiful Lizard Peninsula, renowned for its dramatic coastline, picturesque harbours and stunning beaches. Detached status not stated.",
       "image": "images/home-farm-barns.jpg"
-    },
-    {
-      "id": "rightmove-156116897",
-      "scenario": 1,
-      "rank": 21,
-      "name": "Semi-detached house, Treven",
-      "area": "Treven, Tintagel, Cornwall, PL34 0DT",
-      "url": "https://www.rightmove.co.uk/properties/156116897",
-      "price": "£445,000",
-      "beds": 6,
-      "land_garden": "Garden with lawn, orchard and greenhouse; size not stated",
-      "garage": "Yes — large garage",
-      "note": "6-bedroom semi-detached house in Treven, Cornwall. Super Country and Coastline Views. The listing does not describe nearby walks or coast access. The listing flags modernisation, updating or renovation work.",
-      "image": "images/semi-detached-house-treven.jpg"
-    },
-    {
-      "id": "rightmove-88594524",
-      "scenario": 1,
-      "rank": 22,
-      "name": "Puddle Cottages",
-      "area": "Puddle Cottages, Lanlivery, Bodmin, Cornwall, PL30 5BY",
-      "url": "https://www.rightmove.co.uk/properties/88594524",
-      "price": "£450,000 guide",
-      "beds": 3,
-      "land_garden": "Plot of about a fifth of an acre, per the listing.",
-      "garage": "Yes — detached garage",
-      "note": "3-bedroom semi-detached house in Lanlivery, Cornwall. Character Cornish Cottage. It enjoys fine pastoral views and is surrounded by a number of picturesque walks.",
-      "image": "images/puddle-cottages.jpg"
     },
     {
       "id": "rightmove-89472939",
       "scenario": 1,
-      "rank": 23,
+      "rank": 10,
       "name": "Detached house, Swanpool",
       "area": "Swanpool, Cornwall, TR11 5XD",
       "url": "https://www.rightmove.co.uk/properties/89472939",
@@ -341,7 +160,7 @@
     {
       "id": "rightmove-90048333",
       "scenario": 1,
-      "rank": 24,
+      "rank": 11,
       "name": "Bungalow, Rosudgeon",
       "area": "Rosudgeon, Penzance, Cornwall, TR20 9PF",
       "url": "https://www.rightmove.co.uk/properties/90048333",
@@ -355,7 +174,7 @@
     {
       "id": "rightmove-93252390",
       "scenario": 1,
-      "rank": 25,
+      "rank": 12,
       "name": "Farmhouse, Bodelva",
       "area": "Bodelva, Par, Cornwall, PL24 2SZ",
       "url": "https://www.rightmove.co.uk/properties/93252390",
@@ -369,7 +188,7 @@
     {
       "id": "rightmove-94709823",
       "scenario": 1,
-      "rank": 26,
+      "rank": 13,
       "name": "Bungalow, Tremail",
       "area": "Tremail, Camelford, Cornwall, PL32 9YQ",
       "url": "https://www.rightmove.co.uk/properties/94709823",
@@ -383,7 +202,7 @@
     {
       "id": "rightmove-154170368",
       "scenario": 1,
-      "rank": 27,
+      "rank": 14,
       "name": "Cottage, Minions",
       "area": "Minions, Liskeard, Cornwall, PL14 5LF",
       "url": "https://www.rightmove.co.uk/properties/154170368",
@@ -397,7 +216,7 @@
     {
       "id": "rightmove-164739989",
       "scenario": 1,
-      "rank": 28,
+      "rank": 15,
       "name": "Detached house, St. Gennys",
       "area": "St. Gennys, Bude, Cornwall, EX23 0BG",
       "url": "https://www.rightmove.co.uk/properties/164739989",
@@ -409,37 +228,9 @@
       "image": "images/detached-house-st-gennys.jpg"
     },
     {
-      "id": "rightmove-164443772",
-      "scenario": 1,
-      "rank": 29,
-      "name": "Two coastal bungalows, Bude",
-      "area": "2 x Coastal Bungalows - Bude, Cornwall, EX23 0LY",
-      "url": "https://www.rightmove.co.uk/properties/164443772",
-      "price": "£599,950 guide",
-      "beds": 5,
-      "land_garden": "Plot of approximately 0.5 acres for both bungalows, per the listing.",
-      "garage": "Yes — adjoining garage",
-      "note": "5-bedroom bungalow in Bude, Cornwall. With direct access to the South West coast path and enjoying far reaching coastal outlooks.",
-      "image": "images/two-coastal-bungalows-bude.jpg"
-    },
-    {
-      "id": "rightmove-91922106",
-      "scenario": 1,
-      "rank": 30,
-      "name": "Hendra Croft",
-      "area": "Hendra Croft, Newquay, Cornwall, TR8 5QP",
-      "url": "https://www.rightmove.co.uk/properties/91922106",
-      "price": "£600,000",
-      "beds": 6,
-      "land_garden": "Plot of about half an acre, per the listing.",
-      "garage": "Yes — garage/workshop",
-      "note": "6-bedroom character property in Newquay, Cornwall. Well presented 4 bedroom, 2 bathroom Farmhouse. The listing does not describe nearby walks or coast access.",
-      "image": "images/hendra-croft.jpg"
-    },
-    {
       "id": "rightmove-90190614",
       "scenario": 1,
-      "rank": 31,
+      "rank": 16,
       "name": "Character property, Nr Godolphin Cross",
       "area": "Nr Godolphin Cross, Helston, Cornwall, TR13 9RG",
       "url": "https://www.rightmove.co.uk/properties/90190614",
@@ -452,7 +243,7 @@
     {
       "id": "rightmove-93468180",
       "scenario": 1,
-      "rank": 32,
+      "rank": 17,
       "name": "Detached house, Altarnun",
       "area": "Altarnun, Launceston, Cornwall, PL15 7SY",
       "url": "https://www.rightmove.co.uk/properties/93468180",
@@ -464,23 +255,9 @@
       "image": "images/detached-house-altarnun.jpg"
     },
     {
-      "id": "rightmove-161192009",
-      "scenario": 1,
-      "rank": 33,
-      "name": "Detached house, Tregeare",
-      "area": "Tregeare, Launceston, Cornwall, PL15 8RE",
-      "url": "https://www.rightmove.co.uk/properties/161192009",
-      "price": "£615,000",
-      "beds": 6,
-      "land_garden": "Garden with lawn, pond and greenhouse; size not stated",
-      "garage": "Yes — integral double garage",
-      "note": "6-bedroom detached house in Tregeare, Cornwall. The listing does not describe nearby walks or coast access.",
-      "image": "images/detached-house-tregeare.jpg"
-    },
-    {
       "id": "rightmove-89929545",
       "scenario": 1,
-      "rank": 34,
+      "rank": 18,
       "name": "Detached house, Creegbrawse",
       "area": "Creegbrawse, Chacewater, Truro, Cornwall, TR4 8NE",
       "url": "https://www.rightmove.co.uk/properties/89929545",
@@ -494,7 +271,7 @@
     {
       "id": "rightmove-174482489",
       "scenario": 1,
-      "rank": 35,
+      "rank": 19,
       "name": "Detached house, Tregenna",
       "area": "Tregenna, Blisland, Cornwall, PL30 4QJ",
       "url": "https://www.rightmove.co.uk/properties/174482489",
@@ -508,7 +285,7 @@
     {
       "id": "rightmove-91300368",
       "scenario": 1,
-      "rank": 36,
+      "rank": 20,
       "name": "Glebe Cottage",
       "area": "Glebe Cottage, Pillaton, Saltash, Cornwall, PL12 6QS",
       "url": "https://www.rightmove.co.uk/properties/91300368",
@@ -522,7 +299,7 @@
     {
       "id": "rightmove-88847433",
       "scenario": 1,
-      "rank": 37,
+      "rank": 21,
       "name": "Detached house, Golant",
       "area": "Golant, Fowey, Cornwall, PL23 1LH",
       "url": "https://www.rightmove.co.uk/properties/88847433",
@@ -536,7 +313,7 @@
     {
       "id": "rightmove-95065626",
       "scenario": 1,
-      "rank": 38,
+      "rank": 22,
       "name": "Barn conversion, Canworthy Water",
       "area": "Canworthy Water, Launceston, Cornwall, PL15 8UB",
       "url": "https://www.rightmove.co.uk/properties/95065626",
@@ -550,7 +327,7 @@
     {
       "id": "rightmove-93519894",
       "scenario": 1,
-      "rank": 39,
+      "rank": 23,
       "name": "Detached house, Lower Penelewey",
       "area": "Lower Penelewey, Feock, Cornwall, TR3 6QY",
       "url": "https://www.rightmove.co.uk/properties/93519894",
@@ -562,23 +339,9 @@
       "image": "images/detached-house-lower-penelewey.jpg"
     },
     {
-      "id": "rightmove-90358983",
-      "scenario": 1,
-      "rank": 40,
-      "name": "Runnelstone Cottages",
-      "area": "Runnelstone Cottages, St. Levan, Cornwall, TR19 6LU",
-      "url": "https://www.rightmove.co.uk/properties/90358983",
-      "price": "£600,000 guide",
-      "beds": 4,
-      "land_garden": "Plot of approximately a third of an acre, per the listing.",
-      "garage": "Yes — double garage, workshop",
-      "note": "4-bedroom semi-detached house in St. Levan, Cornwall. Bespoke kitchen/living room with views. The listing does not describe nearby walks or coast access.",
-      "image": "images/runnelstone-cottages.jpg"
-    },
-    {
       "id": "rightmove-94418628",
       "scenario": 1,
-      "rank": 41,
+      "rank": 24,
       "name": "Barn conversion, Tregolls",
       "area": "Tregolls, Stithians, Truro, Cornwall, TR3 7BX",
       "url": "https://www.rightmove.co.uk/properties/94418628",
@@ -592,7 +355,7 @@
     {
       "id": "rightmove-93681534",
       "scenario": 1,
-      "rank": 42,
+      "rank": 25,
       "name": "House, Tresean",
       "area": "Tresean, Cubert, Newquay, Cornwall, TR8 5HN",
       "url": "https://www.rightmove.co.uk/properties/93681534",
@@ -600,27 +363,13 @@
       "beds": 4,
       "land_garden": "Garden with lawn and terrace; size not stated",
       "garage": "Yes — double garage, double garaging",
-      "note": "4-bedroom house in Tresean, Cornwall. High quality contemporary barn conversion offering spacious accommodation over two floors. The listing does not describe nearby walks or coast access.",
+      "note": "4-bedroom house in Tresean, Cornwall. High quality contemporary barn conversion offering spacious accommodation over two floors. The listing does not describe nearby walks or coast access. Detached status not stated.",
       "image": "images/house-tresean.jpg"
-    },
-    {
-      "id": "rightmove-93498807",
-      "scenario": 1,
-      "rank": 43,
-      "name": "Semi-detached bungalow, Winards Perch",
-      "area": "Winards Perch, St Columb, Cornwall, TR9 6DE",
-      "url": "https://www.rightmove.co.uk/properties/93498807",
-      "price": "£650,000 guide",
-      "beds": 4,
-      "land_garden": "Garden with lawn and river frontage; size not stated",
-      "garage": "Yes — substantial detached garage",
-      "note": "4-bedroom semi-detached bungalow in Winards Perch, Cornwall. Country side views. The listing does not describe nearby walks or coast access.",
-      "image": "images/semi-detached-bungalow-winards-perch.jpg"
     },
     {
       "id": "rightmove-88015074",
       "scenario": 1,
-      "rank": 44,
+      "rank": 26,
       "name": "Old Smithy Cottage",
       "area": "Old Smithy Cottage, Mawgan Porth, Cornwall, TR8 4BY",
       "url": "https://www.rightmove.co.uk/properties/88015074",
@@ -634,7 +383,7 @@
     {
       "id": "rightmove-91981497",
       "scenario": 1,
-      "rank": 45,
+      "rank": 27,
       "name": "Detached house, Zelah",
       "area": "Zelah, Truro, Cornwall, TR4 9HR",
       "url": "https://www.rightmove.co.uk/properties/91981497",
@@ -648,7 +397,7 @@
     {
       "id": "rightmove-173693312",
       "scenario": 1,
-      "rank": 46,
+      "rank": 28,
       "name": "Detached house, Tremar",
       "area": "Tremar, Liskeard, Cornwall, PL14 5HF",
       "url": "https://www.rightmove.co.uk/properties/173693312",
@@ -662,7 +411,7 @@
     {
       "id": "rightmove-94359765",
       "scenario": 1,
-      "rank": 47,
+      "rank": 29,
       "name": "Detached house, Gunnislake",
       "area": "Calstock Road, Gunnislake, Cornwall, PL18 9BX",
       "url": "https://www.rightmove.co.uk/properties/94359765",
@@ -676,7 +425,7 @@
     {
       "id": "rightmove-150879665",
       "scenario": 1,
-      "rank": 48,
+      "rank": 30,
       "name": "Cottage, Treween",
       "area": "Treween, Altarnun, Cornwall, PL15 7RD",
       "url": "https://www.rightmove.co.uk/properties/150879665",
@@ -690,7 +439,7 @@
     {
       "id": "rightmove-174408011",
       "scenario": 1,
-      "rank": 49,
+      "rank": 31,
       "name": "Detached house, Blunts",
       "area": "Blunts, Saltash, Cornwall, PL12 5AX",
       "url": "https://www.rightmove.co.uk/properties/174408011",
@@ -704,7 +453,7 @@
     {
       "id": "rightmove-92385579",
       "scenario": 1,
-      "rank": 50,
+      "rank": 32,
       "name": "Detached house, Penvale",
       "area": "Penvale, St. Gluvias, Penryn, Cornwall, TR10 9AL",
       "url": "https://www.rightmove.co.uk/properties/92385579",
@@ -716,23 +465,9 @@
       "image": "images/detached-house-penvale.jpg"
     },
     {
-      "id": "rightmove-91597440",
-      "scenario": 1,
-      "rank": 51,
-      "name": "Semi-detached house, Mawgan",
-      "area": "Mawgan, Helston, Cornwall, TR12 6BD",
-      "url": "https://www.rightmove.co.uk/properties/91597440",
-      "price": "£595,000 guide",
-      "beds": 6,
-      "land_garden": "Garden; size not stated",
-      "garage": "Yes — garage/workshop",
-      "note": "6-bedroom semi-detached house in Mawgan, Cornwall. 1 Bedroom AirBnB Caravan Lodge. The listing does not describe nearby walks or coast access. The listing flags modernisation, updating or renovation work.",
-      "image": "images/semi-detached-house-mawgan.jpg"
-    },
-    {
       "id": "rightmove-95785314",
       "scenario": 1,
-      "rank": 52,
+      "rank": 33,
       "name": "Detached house, Boswinger",
       "area": "Boswinger, St. Austell, Cornwall, PL26 6LL",
       "url": "https://www.rightmove.co.uk/properties/95785314",
@@ -744,23 +479,9 @@
       "image": "images/detached-house-boswinger.jpg"
     },
     {
-      "id": "rightmove-90946338",
-      "scenario": 1,
-      "rank": 53,
-      "name": "Detached house, Tredinney",
-      "area": "Tredinney, near St Buryan, Cornwall, TR19 6HX",
-      "url": "https://www.rightmove.co.uk/properties/90946338",
-      "price": "£650,000",
-      "beds": 5,
-      "land_garden": "Garden with summerhouse; size not stated",
-      "garage": "Yes — double garage, workshop",
-      "note": "5-bedroom detached house in Tredinney, Cornwall. Several outbuildings inc little barn. The listing does not describe nearby walks or coast access.",
-      "image": "images/detached-house-tredinney.jpg"
-    },
-    {
       "id": "rightmove-174961640",
       "scenario": 1,
-      "rank": 54,
+      "rank": 34,
       "name": "Detached house, Hellescott",
       "area": "Hellescott, Launceston, Cornwall, PL15 8LL",
       "url": "https://www.rightmove.co.uk/properties/174961640",
@@ -773,7 +494,7 @@
     {
       "id": "rightmove-88763409",
       "scenario": 1,
-      "rank": 55,
+      "rank": 35,
       "name": "Detached house, Sheviock",
       "area": "Sheviock, Torpoint, Corwall, Cornwall, PL11 3EH",
       "url": "https://www.rightmove.co.uk/properties/88763409",
@@ -787,7 +508,7 @@
     {
       "id": "rightmove-92936289",
       "scenario": 1,
-      "rank": 56,
+      "rank": 36,
       "name": "Detached house, Lowertown",
       "area": "Lowertown, Helston, Cornwall, TR13 0DA",
       "url": "https://www.rightmove.co.uk/properties/92936289",
@@ -801,7 +522,7 @@
     {
       "id": "rightmove-88444515",
       "scenario": 1,
-      "rank": 57,
+      "rank": 37,
       "name": "House, Egloskerry",
       "area": "Egloskerry, Launceston, Cornwall, PL15 8RY",
       "url": "https://www.rightmove.co.uk/properties/88444515",
@@ -815,7 +536,7 @@
     {
       "id": "rightmove-94252224",
       "scenario": 1,
-      "rank": 58,
+      "rank": 38,
       "name": "Detached house, Lanivet",
       "area": "Lanivet, Bodmin, Cornwall, PL30 5HW",
       "url": "https://www.rightmove.co.uk/properties/94252224",
@@ -1006,22 +727,9 @@
       "image": "images/bishops-court.jpg"
     },
     {
-      "id": "rightmove-91357314",
-      "scenario": 2,
-      "rank": 14,
-      "name": "Detached house, Dent",
-      "area": "Dent, Sedbergh, Cumbria, LA10 5QT",
-      "url": "https://www.rightmove.co.uk/properties/91357314",
-      "price": "£875,000 offers in region of",
-      "beds": 5,
-      "land_garden": "Approximately 14.59 acres in total as stated in the listing, described as including pasture.",
-      "note": "5-bedroom detached house in Dent, Cumbria. Dales smallholding with panoramic views. Offering farmhouse, self-contained cottage, range of outbuildings and 14.59 acres or thereabouts.",
-      "image": "images/detached-house-dent.jpg"
-    },
-    {
       "id": "rightmove-93155454",
       "scenario": 2,
-      "rank": 15,
+      "rank": 14,
       "name": "Sellet Lodge",
       "area": "Sellet Lodge, Stainton, Kendal, Cumbria, LA8 0LE",
       "url": "https://www.rightmove.co.uk/properties/93155454",
@@ -1035,7 +743,7 @@
     {
       "id": "rightmove-95828823",
       "scenario": 2,
-      "rank": 16,
+      "rank": 15,
       "name": "Barn conversion, Wettenhall",
       "area": "Douglas Lane, Wettenhall, Cheshire, CW7 4BH",
       "url": "https://www.rightmove.co.uk/properties/95828823",
@@ -1043,13 +751,13 @@
       "beds": 4,
       "land_garden": "Approximately 5 acres in total as stated in the listing.",
       "garage": "Yes — large double garage",
-      "note": "4-bedroom barn conversion in Wettenhall, Cheshire. Tree-lined approach via Douglas Lane, with a private drive shared with just the original farmhouse and one other barn conversion. The listing mentions separate accommodation (annexe, coach house).",
+      "note": "4-bedroom barn conversion in Wettenhall, Cheshire. Tree-lined approach via Douglas Lane, with a private drive shared with just the original farmhouse and one other barn conversion. The listing mentions separate accommodation (annexe, coach house). Detached status not stated.",
       "image": "images/barn-conversion-wettenhall.jpg"
     },
     {
       "id": "rightmove-162326351",
       "scenario": 2,
-      "rank": 17,
+      "rank": 16,
       "name": "Grange House",
       "area": "Grange House, Bampton Grange, Penrith, Cumbria, CA10 2QR",
       "url": "https://www.rightmove.co.uk/properties/162326351",
@@ -1061,23 +769,9 @@
       "image": "images/grange-house.jpg"
     },
     {
-      "id": "rightmove-92262549",
-      "scenario": 2,
-      "rank": 18,
-      "name": "Semi-detached house, Woodside",
-      "area": "Woodside, High Borrans, Windermere, Cumbria, LA23 1JS",
-      "url": "https://www.rightmove.co.uk/properties/92262549",
-      "price": "£1,185,000",
-      "beds": 5,
-      "land_garden": "Approximately 8 acres in total as stated in the listing.",
-      "garage": "Yes — detached garage",
-      "note": "5-bedroom semi-detached house in Woodside, Cumbria. Wonderful countryside views. The listing mentions separate accommodation (annexe, self-contained accommodation, holiday cottage).",
-      "image": "images/semi-detached-house-woodside.jpg"
-    },
-    {
       "id": "rightmove-95335221",
       "scenario": 2,
-      "rank": 19,
+      "rank": 17,
       "name": "Detached house, St. Clether",
       "area": "St. Clether, Launceston, Cornwall, PL15 8PT",
       "url": "https://www.rightmove.co.uk/properties/95335221",
@@ -1090,7 +784,7 @@
     {
       "id": "rightmove-91751076",
       "scenario": 2,
-      "rank": 20,
+      "rank": 18,
       "name": "Detached house, Boyton",
       "area": "Boyton, Launceston, Cornwall, PL15 8NP",
       "url": "https://www.rightmove.co.uk/properties/91751076",
@@ -1104,7 +798,7 @@
     {
       "id": "rightmove-88318701",
       "scenario": 2,
-      "rank": 21,
+      "rank": 19,
       "name": "Farmhouse, Winnards Perch",
       "area": "Winnards Perch, St. Columb, Cornwall, TR9 6DG",
       "url": "https://www.rightmove.co.uk/properties/88318701",
@@ -1118,7 +812,7 @@
     {
       "id": "rightmove-91460037",
       "scenario": 2,
-      "rank": 22,
+      "rank": 20,
       "name": "Detached house, Carnkie",
       "area": "Carnkie, Wendron, Helston, Cornwall, TR13 0DR",
       "url": "https://www.rightmove.co.uk/properties/91460037",
@@ -1131,7 +825,7 @@
     {
       "id": "rightmove-170176682",
       "scenario": 2,
-      "rank": 23,
+      "rank": 21,
       "name": "Baddiley Hall Lane",
       "area": "Baddiley Hall Lane, Nantwich, CW5 8, Cheshire, CW5 8BS",
       "url": "https://www.rightmove.co.uk/properties/170176682",
@@ -1145,7 +839,7 @@
     {
       "id": "rightmove-88156098",
       "scenario": 2,
-      "rank": 24,
+      "rank": 22,
       "name": "Detached house, Warbstow",
       "area": "Warbstow, Launceston, Cornwall, PL15 8UL",
       "url": "https://www.rightmove.co.uk/properties/88156098",
@@ -1159,7 +853,7 @@
     {
       "id": "rightmove-174987281",
       "scenario": 2,
-      "rank": 25,
+      "rank": 23,
       "name": "Barn conversion, Colne",
       "area": "Coal Pit Lane, Colne, Lancashire, BB8 8NR",
       "url": "https://www.rightmove.co.uk/properties/174987281",
@@ -1173,7 +867,7 @@
     {
       "id": "rightmove-91306875",
       "scenario": 2,
-      "rank": 26,
+      "rank": 24,
       "name": "Barn conversion, Launceston",
       "area": "Launceston, Cornwall, PL15 8PF",
       "url": "https://www.rightmove.co.uk/properties/91306875",
@@ -1184,22 +878,9 @@
       "image": "images/barn-conversion-launceston.jpg"
     },
     {
-      "id": "rightmove-173161061",
-      "scenario": 2,
-      "rank": 27,
-      "name": "Smithy House",
-      "area": "Smithy House, Bridgemere, Nantwich, Cheshire, CW5 7PX",
-      "url": "https://www.rightmove.co.uk/properties/173161061",
-      "price": "£925,000 guide",
-      "beds": 6,
-      "land_garden": "Approximately 3.6 acres in total as stated in the listing.",
-      "note": "6-bedroom house in Bridgemere, Cheshire. Detached two-bedroom Coach House. Detached single-storey annex/studio.",
-      "image": "images/smithy-house.jpg"
-    },
-    {
       "id": "rightmove-171731351",
       "scenario": 2,
-      "rank": 28,
+      "rank": 25,
       "name": "Oaklands Stud, near Nantwich",
       "area": "Detached Country House with Annexe & Equestrian Facilities set in 4.5 acres., Cheshire, CW5 6BT",
       "url": "https://www.rightmove.co.uk/properties/171731351",
@@ -1213,7 +894,7 @@
     {
       "id": "rightmove-88220778",
       "scenario": 2,
-      "rank": 29,
+      "rank": 26,
       "name": "Barn conversion, Halton",
       "area": "Halton, Lancaster, Lancashire, LA2 6PH",
       "url": "https://www.rightmove.co.uk/properties/88220778",
@@ -1227,7 +908,7 @@
     {
       "id": "rightmove-174378812",
       "scenario": 2,
-      "rank": 30,
+      "rank": 27,
       "name": "Detached house, Lewannick",
       "area": "Lewannick, Launceston, Cornwall, PL15 7QQ",
       "url": "https://www.rightmove.co.uk/properties/174378812",
@@ -1240,7 +921,7 @@
     {
       "id": "rightmove-88465143",
       "scenario": 2,
-      "rank": 31,
+      "rank": 28,
       "name": "Detached bungalow, The Meadows",
       "area": "The Meadows, Wrexham Road, Burland, Cheshire, CW5 8NA",
       "url": "https://www.rightmove.co.uk/properties/88465143",
@@ -1253,7 +934,7 @@
     {
       "id": "rightmove-88132896",
       "scenario": 2,
-      "rank": 32,
+      "rank": 29,
       "name": "Hadrians House",
       "area": "Hadrians House, Kirkandrews-On-Eden, Carlisle, Cumbria, CA5 6DJ",
       "url": "https://www.rightmove.co.uk/properties/88132896",
@@ -1266,7 +947,7 @@
     {
       "id": "rightmove-160112822",
       "scenario": 2,
-      "rank": 33,
+      "rank": 30,
       "name": "Character property, Fowey",
       "area": "Passage Lane, Fowey, Cornwall, PL23 1JS",
       "url": "https://www.rightmove.co.uk/properties/160112822",
@@ -1280,7 +961,7 @@
     {
       "id": "rightmove-92020962",
       "scenario": 2,
-      "rank": 34,
+      "rank": 31,
       "name": "Poplar Hall Lane",
       "area": "Poplar Hall Lane, Chorlton, Chester, Cheshire West And Chester, Cheshire, CH2 4DD",
       "url": "https://www.rightmove.co.uk/properties/92020962",
@@ -1292,23 +973,9 @@
       "image": "images/poplar-hall-lane.jpg"
     },
     {
-      "id": "rightmove-92645070",
-      "scenario": 2,
-      "rank": 35,
-      "name": "Semi-detached house, Disley",
-      "area": "Ward Lane, Disley, Cheshire, SK12 2BZ",
-      "url": "https://www.rightmove.co.uk/properties/92645070",
-      "price": "£1,000,000 offers in excess of",
-      "beds": 5,
-      "land_garden": "Approximately 17.87 acres in total as stated in the listing, described as including paddock.",
-      "garage": "Yes — garage, workshop",
-      "note": "5-bedroom semi-detached house in Disley, Cheshire. Stunning panoramic views.",
-      "image": "images/semi-detached-house-disley.jpg"
-    },
-    {
       "id": "rightmove-88636920",
       "scenario": 2,
-      "rank": 36,
+      "rank": 32,
       "name": "Bungalow, Croft",
       "area": "220 Stone Pit Lane, Croft, Cheshire, WA3 7DZ",
       "url": "https://www.rightmove.co.uk/properties/88636920",
@@ -1322,7 +989,7 @@
     {
       "id": "rightmove-159776174",
       "scenario": 2,
-      "rank": 37,
+      "rank": 33,
       "name": "Detached house, St. Ives",
       "area": "Laity Lane, St. Ives, Cornwall, TR26 3HN",
       "url": "https://www.rightmove.co.uk/properties/159776174",
@@ -1335,7 +1002,7 @@
     {
       "id": "rightmove-164586560",
       "scenario": 2,
-      "rank": 38,
+      "rank": 34,
       "name": "Detached house, Ruthern Bridge",
       "area": "Ruthern Bridge, Bodmin, Cornwall, PL30 5LY",
       "url": "https://www.rightmove.co.uk/properties/164586560",
@@ -1349,7 +1016,7 @@
     {
       "id": "rightmove-93745464",
       "scenario": 2,
-      "rank": 39,
+      "rank": 35,
       "name": "Detached house, Sticker",
       "area": "Sticker, St. Austell, Cornwall, PL26 7EH",
       "url": "https://www.rightmove.co.uk/properties/93745464",
@@ -1363,7 +1030,7 @@
     {
       "id": "rightmove-90680640",
       "scenario": 2,
-      "rank": 40,
+      "rank": 36,
       "name": "Detached house, Common Moor",
       "area": "Common Moor, Liskeard, Cornwall, PL14 6ER",
       "url": "https://www.rightmove.co.uk/properties/90680640",
@@ -1377,7 +1044,7 @@
     {
       "id": "rightmove-88469901",
       "scenario": 2,
-      "rank": 41,
+      "rank": 37,
       "name": "Detached house, Lytham",
       "area": "Ballam Road, Lytham, Lancashire, FY8 4NQ",
       "url": "https://www.rightmove.co.uk/properties/88469901",
@@ -1391,7 +1058,7 @@
     {
       "id": "rightmove-95500620",
       "scenario": 2,
-      "rank": 42,
+      "rank": 38,
       "name": "Farmhouse, Rainow",
       "area": "Lamaload Road, Rainow, Macclesfield, Cheshire, SK10 5XP",
       "url": "https://www.rightmove.co.uk/properties/95500620",
@@ -1405,7 +1072,7 @@
     {
       "id": "rightmove-95318544",
       "scenario": 2,
-      "rank": 43,
+      "rank": 39,
       "name": "Rock Farm",
       "area": "Rock Farm, Rock Lane, Burwardsley, Chester, Cheshire, CH3 9PL",
       "url": "https://www.rightmove.co.uk/properties/95318544",
@@ -1419,7 +1086,7 @@
     {
       "id": "rightmove-91084143",
       "scenario": 2,
-      "rank": 44,
+      "rank": 40,
       "name": "Detached house, St Erth",
       "area": "St Erth, Hayle, Cornwall, TR27 6JZ",
       "url": "https://www.rightmove.co.uk/properties/91084143",
@@ -1433,7 +1100,7 @@
     {
       "id": "rightmove-171727394",
       "scenario": 2,
-      "rank": 45,
+      "rank": 41,
       "name": "Barn conversion, Crowntown",
       "area": "Crowntown, Barn conversion set within generous grounds, Cornwall, TR13 0AA",
       "url": "https://www.rightmove.co.uk/properties/171727394",
@@ -1447,7 +1114,7 @@
     {
       "id": "rightmove-92892045",
       "scenario": 2,
-      "rank": 46,
+      "rank": 42,
       "name": "Osborne Farm",
       "area": "Osborne Farm, Wigton, Cumbria, CA7 9SY",
       "url": "https://www.rightmove.co.uk/properties/92892045",
@@ -1458,23 +1125,9 @@
       "image": "images/osborne-farm.jpg"
     },
     {
-      "id": "rightmove-92766132",
-      "scenario": 2,
-      "rank": 47,
-      "name": "Beaumont Cote Manor",
-      "area": "Beaumont Cote Manor, Kellet Lane, Nether Kellet, Lancashire, LA5 8AB",
-      "url": "https://www.rightmove.co.uk/properties/92766132",
-      "price": "£850,000",
-      "beds": 7,
-      "land_garden": "Approximately 3 acres in total as stated in the listing, described as including lawn, woodland and vegetable garden.",
-      "garage": "Yes — garaging",
-      "note": "7-bedroom manor house in Nether Kellet, Lancashire. Grade II Listed Jacobean Manor House. The listing mentions separate accommodation (coach house).",
-      "image": "images/beaumont-cote-manor.jpg"
-    },
-    {
       "id": "rightmove-89364309",
       "scenario": 2,
-      "rank": 48,
+      "rank": 43,
       "name": "Detached house, PENZANCE",
       "area": "Tregassack Road, PENZANCE, Cornwall, TR20 8XG",
       "url": "https://www.rightmove.co.uk/properties/89364309",
@@ -1487,7 +1140,7 @@
     {
       "id": "rightmove-90397902",
       "scenario": 2,
-      "rank": 49,
+      "rank": 44,
       "name": "Detached house, St. Columb",
       "area": "Lower East Street, St. Columb, Cornwall, TR9 6AX",
       "url": "https://www.rightmove.co.uk/properties/90397902",
@@ -1501,7 +1154,7 @@
     {
       "id": "rightmove-166761122",
       "scenario": 2,
-      "rank": 50,
+      "rank": 45,
       "name": "Detached house, St Loy Penzance",
       "area": "St Loy Penzance, Cornwall, TR19 6DJ",
       "url": "https://www.rightmove.co.uk/properties/166761122",
@@ -1515,7 +1168,7 @@
     {
       "id": "rightmove-89992953",
       "scenario": 2,
-      "rank": 51,
+      "rank": 46,
       "name": "Detached house, Clapper Bridge",
       "area": "Clapper Bridge, Quethiock, Cornwall, PL12 5AS",
       "url": "https://www.rightmove.co.uk/properties/89992953",
@@ -1528,7 +1181,7 @@
     {
       "id": "rightmove-90935256",
       "scenario": 2,
-      "rank": 52,
+      "rank": 47,
       "name": "Detached house, Bissoe",
       "area": "Bissoe, Truro, Cornwall, TR4 8SX",
       "url": "https://www.rightmove.co.uk/properties/90935256",
@@ -1542,7 +1195,7 @@
     {
       "id": "zoopla-73828749",
       "scenario": 2,
-      "rank": 53,
+      "rank": 48,
       "name": "Wythmoor House, Stockdalewath (Dalston)",
       "area": "Stockdalewath, Dalston, Cumbria, CA5",
       "url": "https://www.zoopla.co.uk/for-sale/details/73828749/",
@@ -1556,7 +1209,7 @@
     {
       "id": "rightmove-174465578",
       "scenario": 2,
-      "rank": 54,
+      "rank": 49,
       "name": "Detached house, Winscales",
       "area": "Winscales, Workington Cumbria, Cumbria, CA14 4JG",
       "url": "https://www.rightmove.co.uk/properties/174465578",
@@ -1570,7 +1223,7 @@
     {
       "id": "rightmove-88187493",
       "scenario": 2,
-      "rank": 55,
+      "rank": 50,
       "name": "Ball Hall",
       "area": "Ball Hall, Broughton Mills, Cumbria, LA20 6BB",
       "url": "https://www.rightmove.co.uk/properties/88187493",
@@ -1584,7 +1237,7 @@
     {
       "id": "rightmove-88986909",
       "scenario": 2,
-      "rank": 56,
+      "rank": 51,
       "name": "Bank End Farm",
       "area": "Bank End Farm, Lythe Fell Road, Lowgill, Lancaster, Lancashire, LA2 8RE",
       "url": "https://www.rightmove.co.uk/properties/88986909",
@@ -1597,7 +1250,7 @@
     {
       "id": "rightmove-166924841",
       "scenario": 2,
-      "rank": 57,
+      "rank": 52,
       "name": "Detached house, Gulval",
       "area": "Gulval, Penzance, Cornwall, TR20 8YS",
       "url": "https://www.rightmove.co.uk/properties/166924841",
@@ -1610,7 +1263,7 @@
     {
       "id": "rightmove-92155725",
       "scenario": 2,
-      "rank": 58,
+      "rank": 53,
       "name": "Ridley Cottage",
       "area": "Ridley Cottage, Ridley Lane, Mawdesley L40 2RF, Lancashire, L40 2RF",
       "url": "https://www.rightmove.co.uk/properties/92155725",
@@ -1624,7 +1277,7 @@
     {
       "id": "rightmove-88276941",
       "scenario": 2,
-      "rank": 59,
+      "rank": 54,
       "name": "Detached house, Trewen",
       "area": "Trewen, Launceston, Cornwall, PL15 8QF",
       "url": "https://www.rightmove.co.uk/properties/88276941",
@@ -1638,7 +1291,7 @@
     {
       "id": "rightmove-88820103",
       "scenario": 2,
-      "rank": 60,
+      "rank": 55,
       "name": "Character property, Ashton",
       "area": "Ashton, Helston, Cornwall, TR13 9TY",
       "url": "https://www.rightmove.co.uk/properties/88820103",
@@ -1652,7 +1305,7 @@
     {
       "id": "rightmove-93254094",
       "scenario": 2,
-      "rank": 61,
+      "rank": 56,
       "name": "Farmhouse, Betchton",
       "area": "Newcastle Road, Betchton, Sandbach, Cheshire, CW11 2TQ",
       "url": "https://www.rightmove.co.uk/properties/93254094",
@@ -1665,7 +1318,7 @@
     {
       "id": "rightmove-95904225",
       "scenario": 2,
-      "rank": 62,
+      "rank": 57,
       "name": "Detached house, Parklands",
       "area": "Parklands, Middlewich, Cheshire CW10 0PT, Cheshire, CW10 0PT",
       "url": "https://www.rightmove.co.uk/properties/95904225",
@@ -1679,7 +1332,7 @@
     {
       "id": "rightmove-90615210",
       "scenario": 2,
-      "rank": 63,
+      "rank": 58,
       "name": "Detached house, Bulk",
       "area": "Bulk, Lancaster, Lancashire, LA1 3JY",
       "url": "https://www.rightmove.co.uk/properties/90615210",
@@ -1693,7 +1346,7 @@
     {
       "id": "rightmove-91202010",
       "scenario": 2,
-      "rank": 64,
+      "rank": 59,
       "name": "Equestrian property, Perranarworthal",
       "area": "Perranarworthal, Truro, Cornwall, TR3 7PD",
       "url": "https://www.rightmove.co.uk/properties/91202010",
@@ -1706,7 +1359,7 @@
     {
       "id": "rightmove-95659401",
       "scenario": 2,
-      "rank": 65,
+      "rank": 60,
       "name": "Detached house, Congleton",
       "area": "Sandbach Road, Congleton, Cheshire, CW12 4TE",
       "url": "https://www.rightmove.co.uk/properties/95659401",
@@ -1719,7 +1372,7 @@
     {
       "id": "rightmove-92533845",
       "scenario": 2,
-      "rank": 66,
+      "rank": 61,
       "name": "Detached house, Moorswater",
       "area": "Moorswater, Cornwall, PL14 6DU",
       "url": "https://www.rightmove.co.uk/properties/92533845",
@@ -1732,7 +1385,7 @@
     {
       "id": "rightmove-167482631",
       "scenario": 2,
-      "rank": 67,
+      "rank": 62,
       "name": "Holly Tree House",
       "area": "Holly Tree House, Talkin, Brampton, Cumbria, CA8 1LE",
       "url": "https://www.rightmove.co.uk/properties/167482631",
@@ -1746,7 +1399,7 @@
     {
       "id": "rightmove-168058871",
       "scenario": 2,
-      "rank": 68,
+      "rank": 63,
       "name": "Detached house, Haye",
       "area": "Haye, Callington, Cornwall, PL17 7JN",
       "url": "https://www.rightmove.co.uk/properties/168058871",
@@ -1760,7 +1413,7 @@
     {
       "id": "rightmove-94187508",
       "scenario": 2,
-      "rank": 69,
+      "rank": 64,
       "name": "Detached house, Menheniot",
       "area": "Menheniot, Liskeard, Cornwall, PL14 3RG",
       "url": "https://www.rightmove.co.uk/properties/94187508",
@@ -1774,7 +1427,7 @@
     {
       "id": "rightmove-161548190",
       "scenario": 2,
-      "rank": 70,
+      "rank": 65,
       "name": "Detached house, Paul",
       "area": "Paul, Penzance, Cornwall, TR19 6UQ",
       "url": "https://www.rightmove.co.uk/properties/161548190",
@@ -1787,7 +1440,7 @@
     {
       "id": "rightmove-91834149",
       "scenario": 2,
-      "rank": 71,
+      "rank": 66,
       "name": "Detached house, Madron",
       "area": "Madron, Penzance, Cornwall, TR20 8SR",
       "url": "https://www.rightmove.co.uk/properties/91834149",
@@ -1800,7 +1453,7 @@
     {
       "id": "rightmove-93141933",
       "scenario": 2,
-      "rank": 72,
+      "rank": 67,
       "name": "Detached house, Mullion",
       "area": "Laflouder Lane, Mullion, Helston, Cornwall, TR12 7HT",
       "url": "https://www.rightmove.co.uk/properties/93141933",
@@ -1814,7 +1467,7 @@
     {
       "id": "rightmove-163944461",
       "scenario": 2,
-      "rank": 73,
+      "rank": 68,
       "name": "Equestrian property, Mawdesley",
       "area": "Back Lane East, Mawdesley, Ormskirk, Lancashire, L40 3TA",
       "url": "https://www.rightmove.co.uk/properties/163944461",
@@ -1827,7 +1480,7 @@
     {
       "id": "rightmove-89839392",
       "scenario": 2,
-      "rank": 74,
+      "rank": 69,
       "name": "Detached bungalow, Trevilla",
       "area": "Trevilla, Feock, Cornwall, TR3 6QG",
       "url": "https://www.rightmove.co.uk/properties/89839392",
@@ -1841,7 +1494,7 @@
     {
       "id": "rightmove-92111193",
       "scenario": 2,
-      "rank": 75,
+      "rank": 70,
       "name": "Detached house, Langwathby",
       "area": "Langwathby, Penrith, Cumbria, CA10 1NJ",
       "url": "https://www.rightmove.co.uk/properties/92111193",
@@ -1854,7 +1507,7 @@
     {
       "id": "rightmove-90865944",
       "scenario": 2,
-      "rank": 76,
+      "rank": 71,
       "name": "Croft Top Lane",
       "area": "Croft Top Lane, Higham, Lancashire, BB12 9LX",
       "url": "https://www.rightmove.co.uk/properties/90865944",
@@ -1868,7 +1521,7 @@
     {
       "id": "rightmove-87473925",
       "scenario": 2,
-      "rank": 77,
+      "rank": 72,
       "name": "Pells Yeat Farm",
       "area": "Pells Yeat Farm, Kirkby Lonsdale, Cumbria, LA6 2EH",
       "url": "https://www.rightmove.co.uk/properties/87473925",
@@ -1881,7 +1534,7 @@
     {
       "id": "rightmove-92068380",
       "scenario": 2,
-      "rank": 78,
+      "rank": 73,
       "name": "Detached house, Barthomley",
       "area": "Audley Road, Barthomley, Cheshire, CW2 5PL",
       "url": "https://www.rightmove.co.uk/properties/92068380",
@@ -1895,7 +1548,7 @@
     {
       "id": "rightmove-93749436",
       "scenario": 2,
-      "rank": 79,
+      "rank": 74,
       "name": "Detached house, St. Ive",
       "area": "St. Ive, Liskeard, Cornwall, PL14 3NG",
       "url": "https://www.rightmove.co.uk/properties/93749436",
@@ -1908,7 +1561,7 @@
     {
       "id": "rightmove-95549817",
       "scenario": 2,
-      "rank": 80,
+      "rank": 75,
       "name": "Detached house, Whittlestone Head",
       "area": "Whittlestone Head, Darwen, Lancashire, BB3 3RS",
       "url": "https://www.rightmove.co.uk/properties/95549817",
@@ -1922,7 +1575,7 @@
     {
       "id": "rightmove-164018339",
       "scenario": 2,
-      "rank": 81,
+      "rank": 76,
       "name": "Detached house, Hutton End",
       "area": "Hutton End, Penrith, Cumbria, CA11 9TU",
       "url": "https://www.rightmove.co.uk/properties/164018339",
@@ -1935,7 +1588,7 @@
     {
       "id": "rightmove-90552876",
       "scenario": 2,
-      "rank": 82,
+      "rank": 77,
       "name": "Mill Stile",
       "area": "Mill Stile, Spark Bridge, Nr Ulverston, Cumbria, LA12 8BS",
       "url": "https://www.rightmove.co.uk/properties/90552876",
@@ -1948,7 +1601,7 @@
     {
       "id": "rightmove-89139828",
       "scenario": 2,
-      "rank": 83,
+      "rank": 78,
       "name": "Detached house, Cardinham",
       "area": "Cardinham, Praze an beeble- Fantastic equestrian property with 8.5 acres, Cornwall, TR14 9LU",
       "url": "https://www.rightmove.co.uk/properties/89139828",
@@ -1961,7 +1614,7 @@
     {
       "id": "rightmove-175047104",
       "scenario": 2,
-      "rank": 84,
+      "rank": 79,
       "name": "Detached house, Chacewater",
       "area": "Chacewater, Truro, TR4 - Magnificent Five-Bedroom Cornish Farmhouse Set Within 5.7 Acres of Beautiful Grounds!, Cornwall, TR4 8PF",
       "url": "https://www.rightmove.co.uk/properties/175047104",
@@ -1974,7 +1627,7 @@
     {
       "id": "rightmove-89136090",
       "scenario": 2,
-      "rank": 85,
+      "rank": 80,
       "name": "Barn conversion, The Sheepwash",
       "area": "The Sheepwash, Nr. Cumwhitton, Cumbria, CA4 8NL",
       "url": "https://www.rightmove.co.uk/properties/89136090",
@@ -1988,7 +1641,7 @@
     {
       "id": "rightmove-174688436",
       "scenario": 2,
-      "rank": 86,
+      "rank": 81,
       "name": "Detached house, Hough Hole",
       "area": "Hough Hole, Rainow, Macclesfield, Cheshire, SK10 5UW",
       "url": "https://www.rightmove.co.uk/properties/174688436",
@@ -2002,7 +1655,7 @@
     {
       "id": "rightmove-88753053",
       "scenario": 2,
-      "rank": 87,
+      "rank": 82,
       "name": "Detached house, Over Tabley",
       "area": "Chester Road, Over Tabley, Cheshire, WA16 0PR",
       "url": "https://www.rightmove.co.uk/properties/88753053",
@@ -2016,7 +1669,7 @@
     {
       "id": "rightmove-92581980",
       "scenario": 2,
-      "rank": 88,
+      "rank": 83,
       "name": "Mill Holme House",
       "area": "Mill Holme House, Bootle, Millom, Cumbria, LA19 5UL",
       "url": "https://www.rightmove.co.uk/properties/92581980",
@@ -2029,7 +1682,7 @@
     {
       "id": "rightmove-170625119",
       "scenario": 2,
-      "rank": 89,
+      "rank": 84,
       "name": "Detached house, St Martin",
       "area": "St Martin, Helston, Cornwall, TR12 6BU",
       "url": "https://www.rightmove.co.uk/properties/170625119",
@@ -2042,7 +1695,7 @@
     {
       "id": "rightmove-91190613",
       "scenario": 2,
-      "rank": 90,
+      "rank": 85,
       "name": "Detached house, Alston",
       "area": "Alston, Cumbria, CA9 3BP",
       "url": "https://www.rightmove.co.uk/properties/91190613",
@@ -2056,7 +1709,7 @@
     {
       "id": "rightmove-92498103",
       "scenario": 2,
-      "rank": 91,
+      "rank": 86,
       "name": "Detached house, Smallwood",
       "area": "Spen Green, Smallwood, Cheshire, CW11 2UZ",
       "url": "https://www.rightmove.co.uk/properties/92498103",
@@ -2069,7 +1722,7 @@
     {
       "id": "rightmove-88972914",
       "scenario": 2,
-      "rank": 92,
+      "rank": 87,
       "name": "Detached house, Spurstow",
       "area": "Whitchurch Road, Spurstow, Cheshire, CW6 9TD",
       "url": "https://www.rightmove.co.uk/properties/88972914",
@@ -2082,7 +1735,7 @@
     {
       "id": "rightmove-91209606",
       "scenario": 2,
-      "rank": 93,
+      "rank": 88,
       "name": "Country house, Morval",
       "area": "Morval, Looe, Cornwall, PL13 1PN",
       "url": "https://www.rightmove.co.uk/properties/91209606",
@@ -2095,7 +1748,7 @@
     {
       "id": "rightmove-89444892",
       "scenario": 2,
-      "rank": 94,
+      "rank": 89,
       "name": "Barn conversion, Tarporley",
       "area": "Rode Street, Tarporley, Cheshire, CW6 0EF",
       "url": "https://www.rightmove.co.uk/properties/89444892",
@@ -2108,7 +1761,7 @@
     {
       "id": "rightmove-92710374",
       "scenario": 2,
-      "rank": 95,
+      "rank": 90,
       "name": "Detached house, Plain-an-Gwarry",
       "area": "Plain-an-Gwarry, Marazion, Cornwall, TR17 0DR",
       "url": "https://www.rightmove.co.uk/properties/92710374",
@@ -2122,7 +1775,7 @@
     {
       "id": "rightmove-93129606",
       "scenario": 2,
-      "rank": 96,
+      "rank": 91,
       "name": "Hempsgill Howe & Hempsgill Barn",
       "area": "Hempsgill Howe & Hempsgill Barn, Carlisle, Cumbria, CA5 7DR",
       "url": "https://www.rightmove.co.uk/properties/93129606",
@@ -2135,7 +1788,7 @@
     {
       "id": "rightmove-174978911",
       "scenario": 2,
-      "rank": 97,
+      "rank": 92,
       "name": "Eden Grange",
       "area": "Eden Grange, Outhgill, Kirkby Stephen, Cumbria, CA17 4JU",
       "url": "https://www.rightmove.co.uk/properties/174978911",
@@ -2148,7 +1801,7 @@
     {
       "id": "rightmove-87876645",
       "scenario": 2,
-      "rank": 98,
+      "rank": 93,
       "name": "Picton Gorse Farm",
       "area": "Picton Gorse Farm, Ash Hay Lane, Picton, Chester CH2 4JU, Cheshire, CH2 4JU",
       "url": "https://www.rightmove.co.uk/properties/87876645",
@@ -2162,7 +1815,7 @@
     {
       "id": "rightmove-94378152",
       "scenario": 2,
-      "rank": 99,
+      "rank": 94,
       "name": "Detached house, Marton",
       "area": "Cocksmoss Lane, Marton, Cheshire, SK11 9HX",
       "url": "https://www.rightmove.co.uk/properties/94378152",
@@ -2176,7 +1829,7 @@
     {
       "id": "rightmove-92737053",
       "scenario": 2,
-      "rank": 100,
+      "rank": 95,
       "name": "Equestrian property, Macclesfield",
       "area": "Schoolfold Lane, Macclesfield, Cheshire, SK10 4PL",
       "url": "https://www.rightmove.co.uk/properties/92737053",
@@ -2215,23 +1868,9 @@
       "image": "images/heaton-farmhouse.jpg"
     },
     {
-      "id": "rightmove-91059294",
-      "scenario": 3,
-      "rank": 3,
-      "name": "Detached house, Handforth Road, Wilmslow",
-      "area": "Handforth Road, Wilmslow, Cheshire, SK9 2LU",
-      "url": "https://www.rightmove.co.uk/properties/91059294",
-      "price": "£3,250 pcm",
-      "beds": 3,
-      "land_garden": "Just over 5 acres of mature gardens, including lawn, woodland and the River Dean, with fishing rights; all enclosed",
-      "garage": "not stated (substantial driveway parking is listed)",
-      "note": "A fully renovated 3-bed detached house of over 2,500 sq ft on Handforth Road, Wilmslow, with just over 5 acres of lawn, woodland and river. The largest stated rental grounds this week, but only three bedrooms, and it is in Wilmslow rather than open countryside.",
-      "image": "images/wilmslow-handforth-road.jpg"
-    },
-    {
       "id": "rightmove-95070372",
       "scenario": 3,
-      "rank": 4,
+      "rank": 3,
       "name": "Coach house, Clayton-le-Dale (Ribble Valley)",
       "area": "Ribchester Road, Clayton Le Dale, Lancashire, BB1 9EY",
       "url": "https://www.rightmove.co.uk/properties/95070372",
@@ -2244,7 +1883,7 @@
     {
       "id": "rightmove-89317113",
       "scenario": 3,
-      "rank": 5,
+      "rank": 4,
       "name": "Barn conversion, Haighton (Preston)",
       "area": "Haighton Green Lane, Haighton, Preston, Lancashire, PR2 5SQ",
       "url": "https://www.rightmove.co.uk/properties/89317113",
@@ -2258,7 +1897,7 @@
     {
       "id": "rightmove-143735915",
       "scenario": 3,
-      "rank": 6,
+      "rank": 5,
       "name": "Oakfield Farm, Tarporley",
       "area": "The Hall Lane, Tarporley, Cheshire, CW6 9AU",
       "url": "https://www.rightmove.co.uk/properties/143735915",
@@ -2272,7 +1911,7 @@
     {
       "id": "onthemarket-20207601",
       "scenario": 3,
-      "rank": 7,
+      "rank": 6,
       "name": "Bearda Mill, Swythamley (Wincle)",
       "area": "Swythamley, Wincle, Macclesfield, Cheshire, SK11",
       "url": "https://www.onthemarket.com/details/20207601/",
@@ -2286,7 +1925,7 @@
     {
       "id": "rightmove-174866735",
       "scenario": 3,
-      "rank": 8,
+      "rank": 7,
       "name": "Meadow House, Zelah (Truro)",
       "area": "Scotland Road, Zelah, Truro, Cornwall, TR4 9JG",
       "url": "https://www.rightmove.co.uk/properties/174866735",
@@ -2299,7 +1938,7 @@
     {
       "id": "rightmove-95428323",
       "scenario": 3,
-      "rank": 9,
+      "rank": 8,
       "name": "Littlewood Barn, Staveley (Kendal)",
       "area": "Staveley, Kendal, Cumbria, LA8 9QU",
       "url": "https://www.rightmove.co.uk/properties/95428323",
