@@ -1,0 +1,147 @@
+{
+  "week": "2026-11-28",
+  "title": "Week of 28 November 2026",
+  "criteria_widened": false,
+  "scenarios": [
+    {
+      "id": 1,
+      "title": "Cornwall buy"
+    },
+    {
+      "id": 2,
+      "title": "Group buy"
+    },
+    {
+      "id": 3,
+      "title": "Rent"
+    }
+  ],
+  "picks": [
+    {
+      "id": "rightmove-173635745",
+      "scenario": 1,
+      "rank": 1,
+      "name": "Strand House, Treknow (Tintagel)",
+      "area": "Treknow, Tintagel, Cornwall, PL34 0EN",
+      "url": "https://www.rightmove.co.uk/properties/173635745",
+      "price": "£585,000 guide",
+      "beds": 5,
+      "land_garden": "Private enclosed lawned garden with planting and two apple trees; size not stated",
+      "garage": "Yes — garage, plus a workshop (power and water) and a timber garden shed; parking for up to five cars",
+      "note": "Period house in the hamlet of Treknow, between Tintagel and Trebarwith Strand, in an AONB, with immediate access to the South West Coast Path via an adjacent byway. Five double bedrooms, a garage and workshop, and a 10–15 minute walk to the beach: the closest match this week for size, storage and walks.",
+      "image": "images/strand-house-treknow.jpg"
+    },
+    {
+      "id": "rightmove-167424479",
+      "scenario": 1,
+      "rank": 2,
+      "name": "Barn conversion, Davidstow",
+      "area": "Davidstow, Camelford, Cornwall, PL32 9YA",
+      "url": "https://www.rightmove.co.uk/properties/167424479",
+      "price": "£450,000 guide",
+      "beds": 4,
+      "land_garden": "Enclosed rear garden, mainly lawn with a raised flower bed and paved seating; size not stated",
+      "garage": "Yes — double garage with power, light and water, and a private driveway",
+      "note": "Recently converted barn in a gated hamlet at Davidstow, with Bodmin Moor about 1 mile away. Four bedrooms and a proper double garage at the lower end of the budget; it is semi-detached in a complex of five conversions.",
+      "image": "images/davidstow-barn.jpg"
+    },
+    {
+      "id": "onthemarket-20088670",
+      "scenario": 1,
+      "rank": 3,
+      "name": "Dolphin Cottage, Trewoofe",
+      "area": "Trewoofe, near Lamorna, Penzance, Cornwall, TR19",
+      "url": "https://www.onthemarket.com/details/20088670/",
+      "price": "£600,000",
+      "beds": 3,
+      "land_garden": "Approximately 2.5 acres of wildflower meadow with cottage-style gardens, plus a pond, vegetable patch and polytunnel",
+      "garage": "Yes — detached garage, plus a workshop and a studio",
+      "note": "Country cottage at Trewoofe near Lamorna, with land, a garage, workshop and studio. The listing places nearby Lamorna Cove on the South West Coast Path between Porthcurno and Mousehole. Only three bedrooms, so it is weaker on the bedroom must-have.",
+      "image": "images/dolphin-cottage-trewoofe.jpg"
+    },
+    {
+      "id": "rightmove-94291602",
+      "scenario": 2,
+      "rank": 1,
+      "name": "Long house with annexes and barn, Maxworthy",
+      "area": "Maxworthy, Launceston, Cornwall, PL15 8LZ",
+      "url": "https://www.rightmove.co.uk/properties/94291602",
+      "price": "£825,000",
+      "beds": 9,
+      "land_garden": "Approximately 6 acres of gardens and grounds, including lawned gardens and areas suitable for grazing",
+      "garage": "not stated (a stable block and a large agricultural barn are listed)",
+      "note": "Four dwellings in one plot at Maxworthy, near Launceston: a 4-bed long house, an attached 2-bed cottage/annexe, a separate 1-bed annexe and a detached 2-bed barn, in about 6 acres. The clearest layout this week for four adults living independently.",
+      "image": "images/maxworthy.jpg"
+    },
+    {
+      "id": "rightmove-90099720",
+      "scenario": 2,
+      "rank": 2,
+      "name": "Brannel Mill, Coombe",
+      "area": "Coombe, St Austell, Cornwall, PL26 7LG",
+      "url": "https://www.rightmove.co.uk/properties/90099720",
+      "price": "£1,000,000",
+      "beds": 5,
+      "land_garden": "Approximately 8 acres of formal gardens, paddocks and a field, in a woodland valley",
+      "garage": "not stated (a substantial 40ft barn is described as storage or workshop space)",
+      "note": "A 3-bed farmhouse plus a 1-bed converted mill and a 1-bed barn in a woodland valley at Coombe, near St Austell, in about 8 acres. Three separate dwellings in a quiet setting, well suited to two or more households sharing.",
+      "image": "images/coombe-st-austell.jpg"
+    },
+    {
+      "id": "rightmove-92361783",
+      "scenario": 2,
+      "rank": 3,
+      "name": "House with annexe and studio, Upton Cross",
+      "area": "Upton Cross, Liskeard, Cornwall, PL14 5AU",
+      "url": "https://www.rightmove.co.uk/properties/92361783",
+      "price": "£1,100,000",
+      "beds": 6,
+      "land_garden": "Approximately 5.9 acres of wildlife-rich gardens and grounds with a stream; further land available by separate negotiation",
+      "garage": "not stated",
+      "note": "A 4-bed house with an attached 1-bed annexe and a detached 1-bed studio, in about 5.9 acres of gardens with a stream, on the edge of Bodmin Moor. Two extra living spaces and moorland on the doorstep; full particulars are on request only, and it has been in one ownership for 40 years.",
+      "image": "images/upton-cross.jpg"
+    },
+    {
+      "id": "rightmove-95291769",
+      "scenario": 3,
+      "rank": 1,
+      "name": "Detached house, Adlington",
+      "area": "Adlington, Macclesfield, Cheshire, SK10 4DU",
+      "url": "https://www.rightmove.co.uk/properties/95291769",
+      "price": "£4,000 pcm",
+      "beds": 4,
+      "land_garden": "Extensive grounds beside the River Dean, including a trout lake, open meadow and established woodland; size not stated",
+      "garage": "Yes — detached garage",
+      "note": "A 4-bed detached house in extensive grounds by the River Dean at Adlington, near Macclesfield, with a trout lake, meadow and woodland. The strongest rental match for significant grounds; the exact acreage is not stated, and the rent is at the top of the range.",
+      "image": "images/adlington.jpg"
+    },
+    {
+      "id": "rightmove-95145645",
+      "scenario": 3,
+      "rank": 2,
+      "name": "Farmhouse, Heaton",
+      "area": "Heaton, Macclesfield, Cheshire, SK11 0SH",
+      "url": "https://www.rightmove.co.uk/properties/95145645",
+      "price": "£2,900 pcm",
+      "beds": 5,
+      "land_garden": "Large garden (size not stated) plus adjacent land of approximately 3.6 acres, with 4 stables, a tack room and undercover storage",
+      "garage": "not stated (a carport and undercover storage are listed)",
+      "note": "A 5-bed farmhouse at Heaton, near Macclesfield, with four of the bedrooms described as exceptionally large, a large garden and about 3.6 acres of adjacent land, close to the Peak District National Park. Strong value at £2,900 pcm. It is a private-landlord (OpenRent) listing, so details and the deposit should be checked.",
+      "image": "images/heaton-farmhouse.jpg"
+    },
+    {
+      "id": "rightmove-91059294",
+      "scenario": 3,
+      "rank": 3,
+      "name": "Detached house, Handforth Road, Wilmslow",
+      "area": "Handforth Road, Wilmslow, Cheshire, SK9 2LU",
+      "url": "https://www.rightmove.co.uk/properties/91059294",
+      "price": "£3,250 pcm",
+      "beds": 3,
+      "land_garden": "Just over 5 acres of mature gardens, including lawn, woodland and the River Dean, with fishing rights; all enclosed",
+      "garage": "not stated (substantial driveway parking is listed)",
+      "note": "A fully renovated 3-bed detached house of over 2,500 sq ft on Handforth Road, Wilmslow, with just over 5 acres of lawn, woodland and river. The largest stated rental grounds this week, but only three bedrooms, and it is in Wilmslow rather than open countryside.",
+      "image": "images/wilmslow-handforth-road.jpg"
+    }
+  ]
+}

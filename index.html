@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f3ecdf">
+  <title>House report</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section id="gate" class="gate">
+    <form id="gate-form" class="gate-card">
+      <p class="eyebrow">House report</p>
+      <h1>A passphrase for this phone</h1>
+      <p class="lede">Shortlist, drop, and voice notes are signed before they are sent. The passphrase stays on this phone. It is not written into the report.</p>
+      <label for="passphrase">Passphrase</label>
+      <input id="passphrase" name="passphrase" type="password" autocomplete="off" required>
+      <label class="check"><input id="show-passphrase" type="checkbox"> Show passphrase</label>
+      <button class="primary" type="submit">Save on this phone</button>
+    </form>
+  </section>
+
+  <main id="app" class="wrap" hidden>
+    <header class="top">
+      <div class="top-row">
+        <p class="eyebrow">House report</p>
+        <button id="open-weeks" class="ghost" type="button" aria-expanded="false" aria-controls="sheet">Weeks</button>
+      </div>
+      <h1 id="edition-title">This week</h1>
+      <p id="edition-meta" class="week-label"></p>
+    </header>
+    <p id="widened" class="banner" hidden>The search was widened this week.</p>
+    <button id="retry" class="retry" type="button" hidden>Retry unsent</button>
+    <div id="notice"></div>
+    <div id="report"></div>
+  </main>
+
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <p class="eyebrow">Editions</p>
+      <h2 id="sheet-title">Weeks</h2>
+      <ul id="edition-list"></ul>
+      <div class="sheet-actions">
+        <button id="forget" class="ghost" type="button">Forget passphrase</button>
+        <button id="close-sheet" class="primary" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="logic.js"></script>
+  <script src="sign.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
