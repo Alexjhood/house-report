@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "week": "2026-12-11",
+      "title": "Week of 11 December 2026",
+      "href": "data/2026-12-11.json"
+    },
+    {
       "week": "2026-12-04",
       "title": "Week of 4 December 2026",
       "href": "data/2026-12-04.json"
