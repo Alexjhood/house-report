@@ -1,0 +1,175 @@
+{
+ "week": "2026-12-18",
+ "title": "Week of 18 December 2026",
+ "criteria_widened": true,
+ "scenarios": [
+  {
+   "id": 1,
+   "title": "Cornwall buy"
+  },
+  {
+   "id": 2,
+   "title": "Group buy"
+  },
+  {
+   "id": 3,
+   "title": "Rent"
+  }
+ ],
+ "picks": [
+  {
+   "id": "rightmove-92906850",
+   "scenario": 1,
+   "rank": 1,
+   "name": "Sparry Farm, country home in 2.5 acres, Carharrack",
+   "area": "Carharrack, Cottage with land and outbuildings, TR16 5SH",
+   "url": "https://www.rightmove.co.uk/properties/92906850",
+   "price": "£650,000 guide",
+   "beds": 4,
+   "land_garden": "About 2.5 acres: two paddocks, mature cottage-style gardens, wildlife pond, vegetable and fruit areas",
+   "garage": "Yes — garage, plus stables, workshop, studio and double carport",
+   "note": "Traditional 4-bed country home (four generously sized bedrooms, two staircases, log burners and a Rayburn) in a private spot on the edge of Carharrack village, with direct access to the mining trails for walking, cycling and riding. Extensive outbuildings. Coordinates 50.228 N, 5.175 W, inside the box. Rightmove shows \"Added yesterday\", though Zoopla dates it 9 Sep, so it may not be new to the market.",
+   "image": "images/sparry-farm-carharrack.jpg"
+  },
+  {
+   "id": "rightmove-89640672",
+   "scenario": 1,
+   "rank": 2,
+   "name": "Nancothan Lodge, granite lodge with paddock, Buryas Bridge",
+   "area": "Buryas Bridge, Penzance, TR19, TR19 6AT",
+   "url": "https://www.rightmove.co.uk/properties/89640672",
+   "price": "£650,000 (reduced 15 Dec from £679,950)",
+   "beds": 3,
+   "land_garden": "Gardens wrapping around three sides plus a paddock of about three-quarters of an acre",
+   "garage": "Yes — detached double garage",
+   "note": "Distinctive single-storey detached granite residence, extensively renovated, with three generous double bedrooms, approached by a sweeping gravel drive, in the hamlet of Buryas Bridge about two miles west of Penzance, with country walks nearby. Coordinates 50.107 N, 5.575 W, inside the box.",
+   "image": "images/nancothan-lodge-buryas-bridge.jpg"
+  },
+  {
+   "id": "rightmove-96414195",
+   "scenario": 1,
+   "rank": 3,
+   "name": "Artist's home with sea views, Newtown, Germoe",
+   "area": "Newtown, Germoe, Penzance, Cornwall, TR20 9AB",
+   "url": "https://www.rightmove.co.uk/properties/96414195",
+   "price": "£600,000 guide",
+   "beds": 4,
+   "land_garden": "Wraparound gardens with fruit and vegetable gardens, chicken space and open farmland beyond; size not stated",
+   "garage": "No garage mentioned (separate workshop studio to the rear)",
+   "note": "Widened (no garage mentioned): wonderfully individual 4-bed former artists' home (about 1,866 sq ft) with bold, characterful interiors, a dedicated art studio and workshop studio, south-facing sea views and a traditional gypsy caravan, within striking distance of Praa Sands beach and coast. Coordinates 50.113 N, 5.392 W, inside the box. Added 12 Dec.",
+   "image": "images/artists-home-germoe.jpg"
+  },
+  {
+   "id": "rightmove-95925117",
+   "scenario": 1,
+   "rank": 4,
+   "name": "Relist: coastal house, Wheal Kitty, St Agnes",
+   "area": "Wheal Kitty, St. Agnes, Cornwall, TR5 0RH",
+   "url": "https://www.rightmove.co.uk/properties/95925117",
+   "price": "£535,000 guide (reduced 17 Dec from £550,000)",
+   "beds": 3,
+   "land_garden": "Low-maintenance gardens; size not stated",
+   "garage": "Yes — single garage with remote door",
+   "note": "Relist (price drop): shown on 4 Dec 2026 at £550,000 guide, now reduced to £535,000. 3-bed detached home with first-floor coastal views on the edge of St Agnes, moments from the coastal footpath to Trevaunance Cove and Trevellas. Coordinates 50.315 N, 5.197 W, inside the box.",
+   "image": "images/wheal-kitty-st-agnes.jpg"
+  },
+  {
+   "id": "rightmove-96600045",
+   "scenario": 2,
+   "rank": 1,
+   "name": "Upper Court, house, cottage and annexe in 2.89 acres, Jacobstow",
+   "area": "Broad Langdon, Jacobstow, Bude, EX23 0BZ",
+   "url": "https://www.rightmove.co.uk/properties/96600045",
+   "price": "£900,000 guide",
+   "beds": 4,
+   "land_garden": "About 2.89 acres of gardens, orchard, vegetable garden and paddocks, with stables",
+   "garage": "not stated",
+   "note": "Character 4-bed house (about 1,861 sq ft) with an attached 2-bed cottage (about 892 sq ft), a self-contained 1-bed annexe (Primrose End) and two shepherd's huts run as holiday lets, in countryside 2.5 miles from Jacobstow, near the North Cornwall coast and coast path. Plenty of separate space for four adults. Added 18 Dec.",
+   "image": "images/upper-court-broad-langdon.jpg"
+  },
+  {
+   "id": "rightmove-96589911",
+   "scenario": 2,
+   "rank": 2,
+   "name": "Rivington View, contemporary home in about 7 acres, Heskin",
+   "area": "Wood Lane, Heskin, Chorley, PR7 5NT",
+   "url": "https://www.rightmove.co.uk/properties/96589911",
+   "price": "£1,149,995 offers over",
+   "beds": 4,
+   "land_garden": "About 7 acres including open fields and a pond",
+   "garage": "Yes — detached triple garage",
+   "note": "Exceptional 4-bed detached contemporary home (about 3,091 sq ft) over three floors, one of just three properties in a gated development in Heskin, Lancashire, with panoramic views towards Rivington Pike and countryside walking nearby. Added 18 Dec.",
+   "image": "images/rivington-view-heskin.jpg"
+  },
+  {
+   "id": "rightmove-96529422",
+   "scenario": 2,
+   "rank": 3,
+   "name": "The Woodlands, 6-bed house in 7.95 acres, Mow Cop",
+   "area": "Wood Street, Mow Cop, Stoke-On-Trent, ST7 3PF",
+   "url": "https://www.rightmove.co.uk/properties/96529422",
+   "price": "£950,000 offers over",
+   "beds": 6,
+   "land_garden": "About 7.95 acres of private gardens and woodland, with outdoor pool and pool house",
+   "garage": "Yes — integral double garage",
+   "note": "Individually designed 6-bed, 5-bath detached residence (about 2,949 sq ft) reached by a long woodland drive with electric gates, on an elevated site with views across the Cheshire Plain. Planning permission for a ground-floor extension. ST7 3PF is in Cheshire East. Added 16 Dec.",
+   "image": "images/the-woodlands-mow-cop.jpg"
+  },
+  {
+   "id": "rightmove-96441171",
+   "scenario": 2,
+   "rank": 4,
+   "name": "Equestrian barn conversion in 2.5 acres, St Neot",
+   "area": "St Neot, Liskeard, Cornwall, PL14 6NG",
+   "url": "https://www.rightmove.co.uk/properties/96441171",
+   "price": "£800,000 offers in region of",
+   "beds": 4,
+   "land_garden": "About 2.5 acres in one plot: paddocks, sand school and gardens",
+   "garage": "Yes — double garage with office above",
+   "note": "Detached 4-bed barn conversion (about 2,110 sq ft) with four stables, tack room and about 1,600 sq ft of barns and outbuildings, within walking distance of St Neot village and quiet lanes onto Bodmin Moor. Discreet pre-launch listing: photos are released to registered buyers, so the lead image is the agent's title card, and the map pin shows the village. Added 14 Dec.",
+   "image": "images/barn-conversion-st-neot.jpg"
+  },
+  {
+   "id": "rightmove-96445842",
+   "scenario": 3,
+   "rank": 1,
+   "name": "Overmead, 5/6-bed house in nearly 5 acres, Coosebean",
+   "area": "Coosebean, Truro, TR4 9EA",
+   "url": "https://www.rightmove.co.uk/properties/96445842",
+   "price": "£2,750 pcm",
+   "beds": 6,
+   "land_garden": "Just under 5 acres of woodland, lawns, a large pond and a stream on the boundary",
+   "garage": "Yes — double garage, plus tractor shed, workshop and former gym building",
+   "note": "Substantial detached 5/6-bed family home (about 3,316 sq ft) in wooded grounds a mile from Truro centre. Unfurnished, available 25 Jan 2027. Added 14 Dec.",
+   "image": "images/overmead-coosebean.jpg"
+  },
+  {
+   "id": "rightmove-96519855",
+   "scenario": 3,
+   "rank": 2,
+   "name": "Six-bed barn conversion with paddock, Laila Barns, Ridley",
+   "area": "Laila Barns, Wrexham Road, Ridley, Cheshire, CW6 9RZ",
+   "url": "https://www.rightmove.co.uk/properties/96519855",
+   "price": "£4,000 pcm",
+   "beds": 6,
+   "land_garden": "Lawns, paved entertaining area and an additional garden/paddock opposite; size not stated",
+   "garage": "No — detached double carport",
+   "note": "Large 6-bed barn conversion (about 3,590 sq ft, three receptions) in a collection of converted barns in rural Ridley, Cheshire, with countryside walks nearby. One of two Laila Barns lets this week. Unfurnished, available now. Added 16 Dec.",
+   "image": "images/laila-barns-six-bed-ridley.jpg"
+  },
+  {
+   "id": "rightmove-96519774",
+   "scenario": 3,
+   "rank": 3,
+   "name": "Four-bed barn conversion with stables and paddock, Laila Barns, Ridley",
+   "area": "Laila Barns, Wrexham Road, Ridley, Cheshire, CW6 9RZ",
+   "url": "https://www.rightmove.co.uk/properties/96519774",
+   "price": "£4,250 pcm",
+   "beds": 4,
+   "land_garden": "Generous private gardens, a substantial paddock, two stables and outbuildings; size not stated",
+   "garage": "No — double carport",
+   "note": "Widened (rent about 6% above the £4,000 maximum): 4-bed barn conversion (about 3,708 sq ft over three floors, four receptions) described as one of a development of individual properties, with a detached stable block and paddock, in rural Ridley near Tarporley. Unfurnished, available now. Added 16 Dec.",
+   "image": "images/laila-barns-four-bed-ridley.jpg"
+  }
+ ]
+}
